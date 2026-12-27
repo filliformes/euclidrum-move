@@ -16,9 +16,10 @@
         "Purpose-built",
         "companion for Weird",
         "Dreams: each lane",
-        "sends a note + CC70-77",
-        "(freq) + CC80-87",
-        "(decay) per pulse."
+        "sends a note +",
+        "CC70-77 (freq) +",
+        "CC80-87 (decay) per",
+        "pulse."
       ]
     },
     {
@@ -81,10 +82,12 @@
         "    accent prob",
         "K7 Freq",
         "    CC70+(N-1) value",
-        "    sent on each pulse",
+        "    sent on each",
+        "     pulse",
         "K8 Decay",
         "    CC80+(N-1) value",
-        "    sent on each pulse"
+        "    sent on each",
+        "     pulse"
       ]
     },
     {
@@ -100,12 +103,13 @@
         " 1/16, 1/16T,",
         " 1/16D, 1/32...",
         "",
-        "Set lanes to different",
-        "rates for evolving",
-        "polymeter (4 vs 3 vs",
-        "5 steps over the same",
-        "bar = generative",
-        "tension and release)."
+        "Set lanes to",
+        "different rates for",
+        "evolving polymeter (4",
+        "vs 3 vs 5 steps over",
+        "the same bar =",
+        "generative tension",
+        "and release)."
       ]
     },
     {
@@ -125,9 +129,10 @@
         "to Weird Dreams'",
         "per-voice freq/decay",
         "CC inputs. Drop Weird",
-        "Dreams after Euclidrum",
-        "for instant 8-voice",
-        "drum patterns."
+        "Dreams after",
+        "Euclidrum for instant",
+        "8-voice drum",
+        "patterns."
       ]
     },
     {
